@@ -59,6 +59,13 @@ I use TryHackMe for hands-on cybersecurity training, practical labs, CTFs, and s
 
 [![TryHackMe profile badge](https://raw.githubusercontent.com/giriaryan694-a11y/giriaryan694-a11y/refs/heads/main/thm_badge.png)](https://tryhackme.com/p/giriaryan694a11y)
 
+### 🏆 TryHackMe 2026 Recap
+
+<!-- HERE ADD RECAP IMAGE -->
+<img width="1080" height="1986" alt="recapme-2026-fax" src="https://github.com/user-attachments/assets/93ec6a79-76ac-4266-959a-bc5566857b87" />
+
+
+
 ## 📚 Documentation
 
 My practical notes and write-ups:
