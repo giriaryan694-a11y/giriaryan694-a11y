@@ -29,6 +29,7 @@ Projects focused on AI-assisted offensive security workflows, custom agent confi
 
 | Project | Description |
 | --- | --- |
+| [UpRoot](https://github.com/giriaryan694-a11y/uproot) | AI-powered privilege-escalation copilot for security labs, combining LLMs with interactive shell sessions to assist with enumeration, analysis, and privilege-escalation research. |
 | [OpenCode_OffsecX](https://github.com/giriaryan694-a11y/OpenCode_OffsecX) | OpenCode configuration for authorized offensive security research, penetration testing, CTFs, vulnerability analysis, and cybersecurity experimentation. |
 | [Hermes-EchoNet](https://github.com/giriaryan694-a11y/Hermes-EchoNet) | Hermes Agent customization layer that replaces the default soft personality with a more technical, pentest-oriented workflow assistant using custom `SOUL.md` and `config.yaml` configurations optimized for ethical hacking labs, CTFs, and security research. |
 
@@ -63,8 +64,6 @@ I use TryHackMe for hands-on cybersecurity training, practical labs, CTFs, and s
 
 <!-- HERE ADD RECAP IMAGE -->
 <img width="1080" height="1986" alt="recapme-2026-fax" src="https://github.com/user-attachments/assets/93ec6a79-76ac-4266-959a-bc5566857b87" />
-
-
 
 ## 📚 Documentation
 
