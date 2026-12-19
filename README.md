@@ -74,6 +74,5 @@ My practical notes and write-ups:
 ## 🌐 Find Me Online
 
 - **[GitHub](https://github.com/giriaryan694-a11y)**
-- **[Codeberg](https://codeberg.org/giriaryan694-a11y)**
 
 > Building, breaking, learning, documenting.
