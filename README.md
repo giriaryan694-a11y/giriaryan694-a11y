@@ -74,5 +74,6 @@ My practical notes and write-ups:
 ## 🌐 Find Me Online
 
 - **[GitHub](https://github.com/giriaryan694-a11y)**
+- **[AiSec](https://community.aisec.university/u/3923d85f)**
 
 > Building, breaking, learning, documenting.
