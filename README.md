@@ -42,7 +42,7 @@ Projects focused on AI/ML security, model supply-chain risks, unsafe deserializa
 | [ai-recon](https://github.com/giriaryan694-a11y/ai-recon) | AI/ML infrastructure reconnaissance tool for identifying, fingerprinting, and enumerating exposed AI services. Focuses on discovering model-serving frameworks, vector databases, LLM runtimes, exposed APIs, and other components of the AI attack surface. |
 | [pickle-ride](https://github.com/giriaryan694-a11y/pickle-ride) | Educational PyTorch pickle deserialization RCE demo showing how malicious `.pt` model files can execute arbitrary code during unsafe loading with `torch.load()`. |
 | [argus-ml](https://github.com/giriaryan694-a11y/argus-ml) | AI/ML supply-chain security scanner for detecting malicious payloads, unsafe deserialization, and hidden RCE inside model files such as Pickle and PyTorch. |
-| [AI-Evaluator-Pro](https://github.com/giriaryan694-a11y/AI-Evaluator-Pro) | AI security auditing tool that checks Hugging Face models for supply-chain risks, unsafe formats, and author trust using OSINT and LLMs. Supports direct or discovery-based audits to identify security and integrity issues before deployment. |
+| [AI-Evaluator-Pro](https://github.com/giriaryan694-a11y/AI-Evaluator-Pro) | AI-assisted evaluation tool for Hugging Face models, using repository metadata, OSINT, and LLMs to flag potential supply-chain risks, unsafe formats, and author trust concerns. Supports direct evaluation and model discovery. |
 
 ## 🧪 What I Work On
 
